@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.settings.json",
+  "compilerOptions": {
+    "outDir": "./lib",
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true
+  },
+  "include": ["./src/**/*"],
+  "exclude": ["./src/templates/lightningcomponent/lwc/typeScript/*"]
+}
